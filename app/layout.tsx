@@ -26,6 +26,12 @@ export const metadata: Metadata = {
     "Wedding Invitations",
     "Romantic Digital Experiences",
   ],
+
+
+verification: {
+  google: "MAgSH2H-JRPqoFCOBLgPejSzc2cGxZ-3H1ggeEUkKz4",
+},
+
   openGraph: {
     title: "SAVORA | Turning Moments Into Memories",
     description:
