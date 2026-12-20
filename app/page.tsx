@@ -560,27 +560,25 @@ export default function Home() {
 
        
 {/* LIVE DEMO + REQUEST BUTTONS */}
-<div className="mt-7 space-y-4 border-t border-[#f0dce0] pt-5">
 
+<div className="mt-6 flex flex-wrap gap-3">
   <a
     href="https://birthday-wish-vp57.vercel.app/"
     target="_blank"
     rel="noopener noreferrer"
-    className="flex w-full items-center justify-center gap-2 rounded-full bg-[#8c3d55] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#a64f69]"
+    className="rounded-full bg-[#8c3d55] px-5 py-3 text-sm font-medium text-white transition hover:bg-[#713047]"
   >
     View Live Demo
-    <ArrowRight size={18} />
   </a>
 
   <a
     href="#contact"
-    className="flex items-center justify-between text-sm font-semibold text-[#a64f69]"
+    className="rounded-full border border-[#8c3d55] px-5 py-3 text-sm font-medium text-[#8c3d55] transition hover:bg-[#8c3d55] hover:text-white"
   >
     Request Similar Website
-    <ArrowRight size={18} />
   </a>
-
 </div>
+
 
         </div>
       </motion.div>
